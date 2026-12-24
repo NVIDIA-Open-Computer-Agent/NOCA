@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="24" viewBox="0 0 82 24" role="img">
+  <title>NVIDIA </title>
+  <clipPath id="round"><rect width="82" height="24" rx="4"/></clipPath>
+  <g clip-path="url(#round)"><rect width="82" height="24" fill="#588a00"/></g>
+  <g transform="translate(6 4)" stroke="white" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="1.35"><path d="M1.5 4.5 8 1l6.5 3.5v7L8 15l-6.5-3.5zM2 4.7 8 8l6-3.3M8 8v6.5"/></g>
+  <g fill="white" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">
+    <text x="51.0" y="16.5">NVIDIA</text>
+    <text x="82.0" y="16.5"></text>
+  </g>
+</svg>

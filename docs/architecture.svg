@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 840" role="img" aria-labelledby="title description">
+  <title id="title">Implemented NOCA CLI architecture</title>
+  <desc id="description">Operators and automation invoke the CLI with arguments. The CLI manages OpenShell sandboxes and provisions VMs over SSH. A sandbox calls linked VM tool services over HTTPS, and reaches inference providers through OpenShell and the NOCA router. Optional NeMo Guardrails checks input through a separate safety model.</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172236; }
+      .title { font-size: 32px; font-weight: 700; }
+      .label { font-size: 23px; font-weight: 700; }
+      .body { font-size: 18px; }
+      .note { font-size: 16px; fill: #3c506b; }
+      .arrow { stroke: #446084; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .box { stroke: #9eafc5; stroke-width: 2; rx: 16; }
+    </style>
+    <marker id="arrowhead" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M1 1 L10 5.5 L1 10" fill="none" stroke="#446084" stroke-width="2"/></marker>
+  </defs>
+  <rect width="1600" height="840" fill="#f8fafd"/>
+  <text class="title" x="46" y="53">NOCA command and runtime paths</text>
+
+  <rect class="box" x="45" y="95" width="325" height="135" fill="#eaf3ff"/>
+  <text class="label" x="68" y="137">Operator / automation</text>
+  <text class="body" x="68" y="170">Invokes noca commands</text>
+  <text class="note" x="68" y="198">Human or external harness</text>
+
+  <rect class="box" x="455" y="95" width="505" height="135" fill="#e7efff"/>
+  <text class="label" x="478" y="137">NOCA CLI (Go / Cobra)</text>
+  <text class="body" x="478" y="170">Task, sandbox, VM, gateway, router commands</text>
+  <text class="note" x="478" y="198">Local registry and configuration under ~/.noca</text>
+
+  <path class="arrow" d="M371 144 H450"/>
+  <path class="arrow" d="M454 184 H375"/>
+  <text class="note" x="391" y="119">argv</text>
+  <text class="note" x="386" y="216">output</text>
+
+  <rect class="box" x="55" y="325" width="400" height="165" fill="#edf0ff"/>
+  <text class="label" x="80" y="367">Managed OpenShell gateway</text>
+  <text class="body" x="80" y="403">Sandbox create, exec, logs</text>
+  <text class="note" x="80" y="435">OpenShell control plane</text>
+
+  <rect class="box" x="565" y="325" width="465" height="165" fill="#e7f5f2"/>
+  <text class="label" x="590" y="367">OpenShell sandbox</text>
+  <text class="body" x="590" y="403">Native, Codex or Lite runtime</text>
+  <text class="note" x="590" y="435">Runtime entrypoint via sandbox exec</text>
+
+  <rect class="box" x="1140" y="325" width="415" height="165" fill="#fff2db"/>
+  <text class="label" x="1165" y="367">Target VM / BYOVM</text>
+  <text class="body" x="1165" y="403">Computer, browser, terminal services</text>
+  <text class="note" x="1165" y="435">HTTPS ports 8000, 8001, 8002</text>
+
+  <path class="arrow" d="M580 231 L343 320"/>
+  <text class="note" x="490" y="289">OpenShell CLI operations</text>
+  <path class="arrow" d="M455 407 H560"/>
+  <text class="note" x="465" y="388">manages</text>
+  <path class="arrow" d="M901 231 L1314 320"/>
+  <text class="note" x="1100" y="251">Provisioning, validation and noVNC over SSH</text>
+  <path class="arrow" d="M1031 405 H1135"/>
+
+  <rect class="box" x="45" y="630" width="310" height="130" fill="#edf0ff"/>
+  <text class="label" x="70" y="673">OpenShell enforcement</text>
+  <text class="body" x="70" y="706">HTTP destination + paths</text>
+  <text class="note" x="70" y="733">Sandbox network policy</text>
+
+  <rect class="box" x="435" y="630" width="330" height="130" fill="#e7efff"/>
+  <text class="label" x="460" y="673">NOCA router</text>
+  <text class="body" x="460" y="706">Model aliases and providers</text>
+  <text class="note" x="460" y="733">Port 8090 with optional input checks</text>
+
+  <rect class="box" x="845" y="630" width="350" height="130" fill="#f3eaff"/>
+  <text class="label" x="870" y="673">NeMo Guardrails</text>
+  <text class="body" x="870" y="706">Separate host-side service</text>
+  <text class="note" x="870" y="733">Direct safety-model API</text>
+
+  <rect class="box" x="1275" y="630" width="280" height="130" fill="#e9f6e8"/>
+  <text class="label" x="1300" y="673">Inference providers</text>
+  <text class="body" x="1300" y="706">Selected route / model</text>
+
+  <path class="arrow" d="M650 491 L310 625"/>
+  <text class="note" x="510" y="572">inference requests</text>
+  <path class="arrow" d="M356 695 H430"/>
+  <path class="arrow" d="M766 695 H840"/>
+  <text class="note" x="772" y="670">check</text>
+  <path class="arrow" d="M767 742 C990 818 1250 811 1400 765"/>
+  <text class="note" x="920" y="827">Forward requests after optional input checks</text>
+</svg>

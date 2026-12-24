@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" role="img" aria-labelledby="title description">
+  <title id="title">NOCA native task flow</title>
+  <desc id="description">Start a task in a linked sandbox and inspect its status. If the task needs input, list the requests, respond to the selected request, then start the same task ID without a query. Read the result after the task finishes.</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172236; }
+      .title { font-size: 42px; font-weight: 700; }
+      .subtitle { font-size: 23px; fill: #405776; }
+      .heading { font-size: 28px; font-weight: 700; }
+      .body { font-size: 21px; }
+      .code { font-family: Menlo, Consolas, monospace; font-size: 19px; fill: #173f72; }
+      .label { font-size: 18px; font-weight: 600; fill: #405776; }
+      .card { stroke: #a3b7d1; stroke-width: 2; }
+      .line { stroke: #446084; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M1 1 L7 4 L1 7" fill="none" stroke="#446084" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="880" fill="#f8fafd"/>
+  <text class="title" x="48" y="66">NOCA native task flow</text>
+  <text class="subtitle" x="48" y="110">Link the sandbox to a VM first. Use the same sandbox and task ID throughout the run.</text>
+
+  <rect class="card" x="48" y="165" width="435" height="228" rx="18" fill="#eaf3ff"/>
+  <text class="heading" x="78" y="215">Start a new task</text>
+  <text class="body" x="78" y="257">Supply a new ID and a query.</text>
+  <text class="code" x="78" y="312">noca task start demo \</text>
+  <text class="code" x="102" y="342">--task-id t1 \</text>
+  <text class="code" x="102" y="372">--query "Describe the desktop"</text>
+
+  <path class="line" d="M484 280 H578"/>
+  <rect class="card" x="582" y="165" width="436" height="228" rx="18" fill="#e7efff"/>
+  <text class="heading" x="612" y="215">Check progress</text>
+  <text class="body" x="612" y="257">The agent runs in the sandbox.</text>
+  <text class="body" x="612" y="287">Check again while it works.</text>
+  <text class="code" x="612" y="342">noca task status demo \</text>
+  <text class="code" x="636" y="372">--task-id t1</text>
+
+  <path class="line" d="M1019 280 H1113"/>
+  <text class="label" x="1067" y="258" text-anchor="middle">Finished</text>
+  <rect class="card" x="1117" y="165" width="435" height="228" rx="18" fill="#e7f5f2"/>
+  <text class="heading" x="1147" y="215">Read the result</text>
+  <text class="body" x="1147" y="257">Review the final answer and</text>
+  <text class="body" x="1147" y="287">the outcome of each step.</text>
+  <text class="code" x="1147" y="342">noca task result demo \</text>
+  <text class="code" x="1171" y="372">--task-id t1</text>
+
+  <path class="line" d="M685 394 V452 H265 V507"/>
+  <text class="label" x="282" y="438">Waiting for input or approval</text>
+  <path class="line" d="M1335 510 V452 H915 V397"/>
+  <text class="label" x="1035" y="438">Check status after resuming</text>
+
+  <rect class="card" x="48" y="511" width="435" height="228" rx="18" fill="#fff2db"/>
+  <text class="heading" x="78" y="561">Find the request</text>
+  <text class="body" x="78" y="603">Review the request and save its</text>
+  <text class="body" x="78" y="633">ID in <tspan class="code">REQUEST_ID</tspan>.</text>
+  <text class="code" x="78" y="688">noca task feedback list demo \</text>
+  <text class="code" x="102" y="718">--task-id t1</text>
+
+  <path class="line" d="M484 626 H578"/>
+  <rect class="card" x="582" y="511" width="436" height="228" rx="18" fill="#fff2db"/>
+  <text class="heading" x="612" y="561">Send a response</text>
+  <text class="body" x="612" y="596">For a question, send a message.</text>
+  <text class="code" x="612" y="628">noca task respond demo \</text>
+  <text class="code" x="636" y="658">--task-id t1 \</text>
+  <text class="code" x="636" y="688">--request-id "$REQUEST_ID" \</text>
+  <text class="code" x="636" y="718">--message "Use the browser"</text>
+
+  <path class="line" d="M1019 626 H1113"/>
+  <rect class="card" x="1117" y="511" width="435" height="228" rx="18" fill="#eaf3ff"/>
+  <text class="heading" x="1147" y="561">Resume the task</text>
+  <text class="body" x="1147" y="603">Reuse the original task ID</text>
+  <text class="body" x="1147" y="633">and omit the query.</text>
+  <text class="code" x="1147" y="688">noca task start demo \</text>
+  <text class="code" x="1171" y="718">--task-id t1</text>
+
+  <path d="M48 790 H1552" stroke="#c5d0de" stroke-width="2"/>
+  <text class="body" x="48" y="837">For a tool approval, replace the message with <tspan class="code">--decision approve</tspan> or <tspan class="code">--decision deny</tspan> after reviewing the request.</text>
+</svg>

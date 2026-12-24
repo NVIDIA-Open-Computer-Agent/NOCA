@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="24" viewBox="0 0 150 24" role="img">
+  <title>arXiv 2612.29645</title>
+  <clipPath id="round"><rect width="150" height="24" rx="4"/></clipPath>
+  <g clip-path="url(#round)"><rect width="150" height="24" fill="#4e5359"/><rect x="66" width="84" height="24" fill="#a5373b"/></g>
+  <g transform="translate(6 4)" stroke="white" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="1.35"><path d="M2.5 1.5 13.5 14.5M12.5 1.5 3.5 14.5"/></g>
+  <g fill="white" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">
+    <text x="43.0" y="16.5">arXiv</text>
+    <text x="108.0" y="16.5">2612.29645</text>
+  </g>
+</svg>

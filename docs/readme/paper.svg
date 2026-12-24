@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="24" viewBox="0 0 110 24" role="img">
+  <title>NOCA paper (PDF)</title>
+  <clipPath id="round"><rect width="110" height="24" rx="4"/></clipPath>
+  <g clip-path="url(#round)"><rect width="110" height="24" fill="#4e5359"/><rect x="66" width="44" height="24" fill="#24292f"/></g>
+  <g transform="translate(6 4)" stroke="white" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="1.35"><path d="M3 1.5h7L13 5v9.5H3zM9.5 1.5V5H13M5.5 8h5m-5 3h4"/></g>
+  <g fill="white" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">
+    <text x="43.0" y="16.5">Paper</text>
+    <text x="88.0" y="16.5">PDF</text>
+  </g>
+</svg>
